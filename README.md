@@ -98,6 +98,11 @@ python -m streamlit run app.py
 - Date-based transaction filtering
 - User authentication
 - Downloadable PDF reports
+# Smart Expense Tracker
+
+**[Live Demo](https://smart-expense-tracker-jawhmlen6aeg3qjcnwyzh7.streamlit.app/)** | **[GitHub Repository](https://github.com/f-a-r-a-hp/smart-expense-tracker)**
+
+A personal expense tracking web application built with Python, Streamlit, Pandas, Plotly, and SQLite.
 
 ## Author
 
