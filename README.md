@@ -81,15 +81,15 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-## 📸 Screenshots
+
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
-## Screenshots
+![Smart Expense Tracker Dashboard](screenshots/dashboard.png)
 
-### Dashboard
+## Dashboard Preview
 
 ![Smart Expense Tracker Dashboard](screenshots/dashboard.png)
+
 
 ## Future Improvements
 
