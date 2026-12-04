@@ -14,7 +14,7 @@ from database import (
 
 st.set_page_config(
     page_title="Smart Expense Tracker",
-    page_icon="💰",
+    page_icon="💵",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -134,7 +134,7 @@ balance = total_income - total_expense
 
 with st.sidebar:
 
-    st.markdown("# 💰 Smart Finance")
+    st.markdown("# 💵 Smart Finance")
 
     st.caption("PERSONAL FINANCE MANAGER")
 

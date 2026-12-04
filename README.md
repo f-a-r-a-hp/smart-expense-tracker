@@ -1,11 +1,11 @@
 
-# 💰 Smart Expense Tracker
+# Smart Expense Tracker
 
 A simple and interactive personal finance management application built with Python and Streamlit.
 
 Track your income, monitor expenses, analyze spending patterns, and manage your personal finances through an interactive dashboard.
 
-## 🚀 Features
+## Features
 
 - Track income and expenses
 - Calculate total income, expenses, and balance
@@ -17,7 +17,7 @@ Track your income, monitor expenses, analyze spending patterns, and manage your 
 - Export transaction history as CSV
 - Store transaction data using SQLite
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Streamlit
@@ -25,7 +25,7 @@ Track your income, monitor expenses, analyze spending patterns, and manage your 
 - Plotly
 - SQLite
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 smart-expense-tracker/
@@ -41,7 +41,7 @@ smart-expense-tracker/
 └── screenshots/
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -85,8 +85,13 @@ python -m streamlit run app.py
 
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
+## Screenshots
 
-## 💡 Future Improvements
+### Dashboard
+
+![Smart Expense Tracker Dashboard](screenshots/dashboard.png)
+
+## Future Improvements
 
 - Monthly and yearly financial reports
 - Budget planning and tracking
@@ -94,7 +99,7 @@ python -m streamlit run app.py
 - User authentication
 - Downloadable PDF reports
 
-## 👩‍💻 Author
+## Author
 
 Momtaz Farah Ahmed
 
